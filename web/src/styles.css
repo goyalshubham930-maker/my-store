@@ -1,0 +1,23 @@
+* { box-sizing: border-box; font-family: Inter, system-ui, Arial, sans-serif; }
+body { margin: 0; background: #f2f4f8; color: #1f2937; }
+.topbar { background: #1565d8; color: white; padding: 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.brand { color: white; text-decoration: none; font-weight: 700; font-size: 1.2rem; }
+.topbar nav { display: flex; gap: 14px; }
+.topbar a { color: #eaf2ff; text-decoration: none; }
+.topbar a.active { font-weight: 700; color: #fff; }
+.container { width: min(1200px, 94vw); margin: 1rem auto 2rem; }
+.hero { background: linear-gradient(135deg, #1d4ed8, #60a5fa); color: white; padding: 1.2rem; border-radius: 14px; margin-bottom: 1rem; }
+.hero input { margin-top: .7rem; width: 100%; padding: .75rem; border-radius: 8px; border: none; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px,1fr)); gap: 14px; }
+.card { background: white; border-radius: 12px; padding: .8rem; display: grid; gap: .5rem; }
+.card img { width: 100%; border-radius: 8px; aspect-ratio: 1/1; object-fit: cover; }
+.price-row { display: flex; justify-content: space-between; align-items: center; }
+button { border: none; background: #1565d8; color: white; border-radius: 8px; padding: .5rem .8rem; cursor: pointer; }
+.dashboard-layout { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; }
+.seller-form, .checkout-form { background: white; border-radius: 12px; padding: 1rem; display: grid; gap: .6rem; }
+.seller-form input, .checkout-form input, textarea { width: 100%; padding: .6rem; border-radius: 8px; border: 1px solid #d2d6dc; }
+.seller-list { display: grid; gap: .8rem; }
+.seller-item { background: white; border-radius: 12px; padding: .8rem; display: flex; justify-content: space-between; align-items: center; }
+.checkout ul { background: white; border-radius: 12px; list-style: none; padding: .8rem; }
+.checkout li { display: flex; justify-content: space-between; margin-bottom: .6rem; }
+@media (max-width: 900px) { .dashboard-layout { grid-template-columns: 1fr; } }

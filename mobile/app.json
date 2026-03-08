@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "ShopKart Mobile",
+    "slug": "shopkart-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "shopkart",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1565d8"
+      }
+    }
+  }
+}
